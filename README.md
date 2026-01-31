@@ -2,7 +2,47 @@
 
 A comprehensive WordPress plugin for Cardano NFT minting with dual-signature security, policy wallet management, IPFS pinning, per-wallet mint limits, CSV whitelist management, and automated CIP-27 royalty tokens.
 
-## 🚀 Key Features
+## Installation
+
+### Step 1: Download & Install the Plugin
+
+1. Download the ZIP file from this repository (Code → Download ZIP)
+2. In your WordPress admin, go to **Plugins → Add New → Upload Plugin**
+3. Choose the downloaded ZIP file and click **Install Now**
+4. Click **Activate** once installed
+
+### Step 2: Get Your API Keys (All Free)
+
+You'll need API keys from three services. Free tiers work for most use cases:
+
+| Service | Purpose | Get Your Key |
+|---------|---------|--------------|
+| **ADA Anvil** | Transaction building & blockchain submission | [ada-anvil.io/services/api](https://ada-anvil.io/services/api) |
+| **Pinata** | IPFS storage for NFT images (optional but recommended) | [pinata.cloud](https://pinata.cloud/) |
+| **Blockfrost** | Blockchain queries (used by CardanoPress) | [blockfrost.io](https://blockfrost.io/) |
+
+### Step 3: Configure the Plugin
+
+1. Go to **Cardano Mint → Plugin Setup** in your WordPress admin
+2. Enter your Anvil API keys (mainnet and/or preprod testnet)
+3. Add your Pinata credentials if using IPFS
+4. Set your merchant wallet address for receiving payments
+5. Select your network (use Preprod for testing first!)
+
+### Step 4: Create Your First Mint
+
+1. Go to **Cardano Mint → Policy Wallet** and generate a new wallet
+2. **IMPORTANT:** Save your 24-word seed phrase immediately - it's only shown once!
+3. Go to **Cardano Mint → Mint Manager** to create your first NFT collection
+4. Add the shortcode `[cardano-mint mint-id="YOUR_ID"]` to any page
+
+### Requirements
+
+- WordPress 5.0+
+- PHP 7.4+
+- [CardanoPress](https://cardanopress.io/) plugin (for wallet connections)
+
+## Key Features
 
 ### NFT Minting System
 - **Collection & Variant System**: Create multi-variant collections (e.g., 20-A, 20-B, 20-C) with weighted rarity
