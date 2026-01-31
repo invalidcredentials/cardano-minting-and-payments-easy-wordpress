@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+.env.local
+*.log
+
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# WordPress
+wp-config.php
+
+# Build artifacts
+*.zip
