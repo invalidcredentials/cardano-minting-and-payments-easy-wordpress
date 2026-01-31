@@ -1,4 +1,4 @@
-# Cardano Mint Pay Plugin v3.0
+# Cardano Minting and Payments Wordpress Plugin v3.0
 
 A comprehensive WordPress plugin for Cardano NFT minting with dual-signature security, policy wallet management, IPFS pinning, per-wallet mint limits, CSV whitelist management, and automated CIP-27 royalty tokens.
 
