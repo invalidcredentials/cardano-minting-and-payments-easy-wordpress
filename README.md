@@ -40,7 +40,11 @@ You'll need API keys from three services. Free tiers work for most use cases:
 
 - WordPress 5.0+
 - PHP 7.4+
-- [CardanoPress](https://cardanopress.io/) plugin (for wallet connections)
+
+**Required WordPress Plugins:**
+- [CardanoPress](https://cardanopress.io/) - Core wallet connection functionality
+- [User Access Manager (UAM)](https://wordpress.org/plugins/user-access-manager/) - Access control management
+- [User Role Editor](https://wordpress.org/plugins/user-role-editor/) - Role and capability management
 
 ## Key Features
 
